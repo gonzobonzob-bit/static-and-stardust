@@ -44,7 +44,7 @@
       var other = lang === 'es' ? 'en' : 'es';
       toggle.textContent = other.toUpperCase();
       toggle.setAttribute('lang', other);
-      toggle.setAttribute('aria-label', other === 'es' ? 'Español' : 'English');
+      toggle.setAttribute('aria-label', other === 'es' ? 'Cambiar a español' : 'Switch to English');
       if (onApply) onApply(lang);
     }
 

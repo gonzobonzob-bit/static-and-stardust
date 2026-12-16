@@ -3,14 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.title">Static &amp; Stardust — Welcome!</title>
-<meta name="description" data-i18n-content="meta.desc" content="Welcome to Static &amp; Stardust — retro tees, bookmarks and charm necklaces with a nostalgic, starry glow. From El Paso, TX.">
+<title data-i18n="meta.title">Static &amp; Stardust | Retro Tees, Bookmarks &amp; Charm Necklaces, El Paso TX</title>
+<meta name="description" data-i18n-content="meta.desc" content="Small family shop in El Paso, TX: retro Bigfoot and UFO tees printed to order, laminated illustrated bookmarks and charm necklaces. Shop on Etsy and Shopify.">
 <meta name="theme-color" content="#2a2d4d">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta property="og:title" content="Static &amp; Stardust — Welcome!">
+<meta property="og:title" content="Static &amp; Stardust | Retro Tees, Bookmarks &amp; Charm Necklaces">
 <meta property="og:description" content="Retro tees, bookmarks and charm necklaces with a nostalgic, starry glow.">
-<meta property="og:image" content="https://staticandstardust.com/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://staticandstardust.com/assets/og-1200x630.png">
+<meta property="og:image:alt" content="Static &amp; Stardust radio-tower sunset badge">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Static &amp; Stardust"><meta property="og:url" content="https://staticandstardust.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://staticandstardust.com/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Static & Stardust","url":"https://staticandstardust.com/","logo":"https://staticandstardust.com/assets/logo-badge.png","email":"info@staticandstardust.com","address":{"@type":"PostalAddress","addressLocality":"El Paso","addressRegion":"TX","addressCountry":"US"},"sameAs":["https://staticandstardust.etsy.com","https://staticandstardust.myshopify.com"]}</script>
 <link rel="stylesheet" href="welcome.css">
 </head>
 <body data-page="home">
@@ -27,11 +32,11 @@
         <div class="btns">
           <a class="btn btn-main" href="#bookmarks" data-i18n="hero.bm">Shop bookmarks →</a>
           <a class="btn btn-alt" href="#tees" data-i18n="hero.cta">Shop new tees →</a>
-          <a class="btn btn-alt" href="#necklaces" data-i18n="hero.make">See the necklaces</a>
+          <a class="btn btn-text" href="#necklaces" data-i18n="hero.make">See the necklaces</a>
         </div>
       </div>
       <div class="hero-art">
-        <div class="badge-wrap"><img src="assets/logo-badge.png" alt="Static &amp; Stardust radio-tower sunset badge"></div>
+        <div class="badge-wrap"><img src="assets/logo-badge.png" alt="Static &amp; Stardust radio-tower sunset badge" fetchpriority="high"></div>
         <a class="polaroid p1" href="#tees"><img id="heroTee" alt="Retro UFO Believe tee" width="500" height="500"><span data-i18n="hero.p1">New tees</span></a>
         <a class="polaroid p2" href="#necklaces"><img src="assets/necklace-saturn.jpg" alt="Blue Saturn charm necklace" width="640" height="800"><span data-i18n="hero.p2">Charm necklaces</span></a>
 <a class="polaroid p3" href="#bookmarks"><img src="assets/bookmarks-space-dino.jpg" alt="Space and dinosaur laminated bookmarks" width="500" height="500"><span data-i18n="hero.p3">Bookmarks</span></a>
@@ -40,12 +45,17 @@
     <div class="perks"><span data-i18n="perk1">🌵 From El Paso, TX</span><span data-i18n="perk5">📚 Laminated bookmarks</span><span data-i18n="perk2">🛸 Retro tees, printed to order</span><span data-i18n="perk3">🌙 Necklaces in a gift bag</span><span data-i18n="perk4">📦 Ships within the US</span></div>
     <div class="stripes" aria-hidden="true"></div>
 
-    <section id="card-packs" class="soon">
-      <a class="soonpic" href="contact.html" aria-label="Greeting card packs coming soon">
-        <img class="lang-en" src="assets/card-packs-soon-en.png" alt="Coming soon: Silverio Card Co. greeting card packs, packs of 5 and 10" width="1600" height="400" loading="lazy">
-        <img class="lang-es" src="assets/card-packs-soon-es.png" alt="Muy pronto: paquetes de tarjetas de Silverio Card Co., paquetes de 5 y 10" width="1600" height="400" loading="lazy">
-      </a>
-      <p class="soontxt" data-i18n="soon.p">Greeting card packs are on the way: birthday, love, thank-you and more, with Spanish cards too. Want to hear first? <a href="contact.html">Say hello</a>.</p>
+    <section id="card-packs" class="soon" aria-labelledby="soonh">
+      <div class="soonband">
+        <img class="soon-dog" src="assets/soon-dog.png" alt="" width="284" height="370" loading="lazy">
+        <div class="soon-copy">
+          <span class="soon-pill" data-i18n="soon.pill">PACKS OF 5 &amp; 10</span>
+          <h2 id="soonh" data-i18n="soon.h">Coming soon: Greeting Card Packs</h2>
+          <p data-i18n="soon.p">Birthday, love, thank-you and more. Funny, sweet and a little barky, with Spanish cards too.</p>
+          <small data-i18n="soon.by">by Silverio Card Co.</small>
+        </div>
+        <img class="soon-cards" src="assets/soon-cards.png" alt="" width="305" height="204" loading="lazy">
+      </div>
     </section>
 
     <section id="bookmarks">
@@ -141,7 +151,7 @@
           <div class="tag" data-i18n="story.tag">Our story</div>
           <h2 data-i18n="story.title">Nostalgia, tuned to static</h2>
           <p data-i18n="story.p1">Static &amp; Stardust began with a love of making things and making people happy. The name goes a little deeper: radio static is existence itself, the quiet hum that’s always been there beneath everything. Stardust is the possibility that can make anything one can dream.</p>
-          <p data-i18n="story.p2">From El Paso, we turn those dreams into bookmarks, coasters and charm necklaces made to brighten someone’s day.</p>
+          <p data-i18n="story.p2">From El Paso, we turn those dreams into bookmarks and charm necklaces (and, soon, coasters) made to brighten someone’s day.</p>
         </div>
         <div class="photos">
           <img src="assets/bookmarks-polar-bear.jpg" alt="Polar bear laminated bookmarks" loading="lazy">
@@ -190,11 +200,11 @@
 <script src="i18n.js"></script>
 <script>
 SASi18n(Object.assign({},SAS_SHARED_ES,{
-  'meta.title':'Static &amp; Stardust — ¡Bienvenido!',
-  'meta.desc':'Bienvenido a Static &amp; Stardust — camisetas retro, separadores de libros y collares con dije con un brillo nostálgico y estrellado. Desde El Paso, TX.',
-  'hero.hello':'👋 ¡Hola, bienvenido!',
+  'meta.title':'Static &amp; Stardust | Camisetas retro, separadores y collares con dije, El Paso TX',
+  'meta.desc':'Tienda familiar en El Paso, TX: camisetas retro de Bigfoot y ovnis impresas bajo pedido, separadores ilustrados laminados y collares con dije. Compra en Etsy y Shopify.',
+  'hero.hello':'👋 ¡Hola, te damos la bienvenida!',
   'hero.title':'Cositas con un<br><span class="grad">brillo estrellado.</span>',
-  'hero.lede':'Camisetas retro, separadores de libros y collares con dije hechos con cariño por las noches de tele retro, las leyendas del desierto y los grandes cielos estrellados. Desde nuestro rinconcito de El Paso, Texas.',
+  'hero.lede':'Camisetas retro, separadores de libros y collares con dije hechos con cariño, inspirados en las noches de tele retro, las leyendas del desierto y los grandes cielos estrellados. Desde nuestro rinconcito de El Paso, Texas.',
   'hero.cta':'Ver camisetas nuevas →',
   'hero.make':'Ver los collares',
   'hero.p1':'Camisetas nuevas','hero.p2':'Collares con dije','hero.p3':'Separadores','hero.bm':'Ver separadores →','perk5':'📚 Separadores laminados',
@@ -207,7 +217,8 @@ SASi18n(Object.assign({},SAS_SHARED_ES,{
   'neck.sub':'Un dije con una cadena delicada, guardado en una bolsita de regalo con lunas y estrellas. Aquí tienes algunos favoritos, y hay más dijes en la tienda de Etsy.',
   'neck.all':'Visitar la tienda de Etsy →',
   'neck.gift':'<b>Idea para el calcetín navideño:</b> cada collar llega listo para regalar, así que es un detalle fácil para dar las gracias, para una fiesta o para las fiestas.',
-  'soon.p':'Los paquetes de tarjetas de felicitación vienen en camino: cumpleaños, amor, gracias y más, también en español. ¿Quieres enterarte primero? <a href="contact.html">Escríbenos</a>.',
+  'soon.pill':'PAQUETES DE 5 Y 10','soon.h':'Muy pronto: paquetes de tarjetas',
+  'soon.p':'Cumpleaños, amor, gracias y más. Divertidas, tiernas y con mucho ladrido, también en español.','soon.by':'por Silverio Card Co.',
   'make.tag':'Lo que hacemos',
   'make.title':'Pequeños detalles para tu estante, escritorio y cuello',
   'make.sub':'Los separadores y collares se terminan a mano, y nuestras camisetas se imprimen bajo pedido. Regalos que querrás quedarte para ti. Los posavasos cortados con láser vienen en camino.',
@@ -220,10 +231,10 @@ SASi18n(Object.assign({},SAS_SHARED_ES,{
   'story.tag':'Nuestra historia',
   'story.title':'Nostalgia, sintonizada en estática',
   'story.p1':'Static & Stardust nació del amor por crear cosas y hacer felices a las personas. El nombre va un poco más profundo: la estática de la radio es la existencia misma, el zumbido silencioso que siempre ha estado ahí, bajo todo. El polvo de estrellas es la posibilidad que puede crear cualquier cosa que alguien pueda soñar.',
-  'story.p2':'Desde El Paso, convertimos esos sueños en separadores, posavasos y collares con dije hechos para alegrarle el día a alguien.',
+  'story.p2':'Desde El Paso, convertimos esos sueños en separadores y collares con dije (y, muy pronto, posavasos) hechos para alegrarle el día a alguien.',
   'find.tag':'Encuéntranos',
   'find.title':'Ven a saludar',
-  'find.sub':'Nuestras tiendas ya están abiertas. Ponte cómodo y echa un vistazo.',
+  'find.sub':'Nuestras tiendas ya están abiertas. Acomódate y echa un vistazo.',
   'find.etsy':'Separadores y collares',
   'find.shopify':'Camisetas y más',
   'find.mail':'info@staticandstardust.com',
