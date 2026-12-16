@@ -223,3 +223,13 @@ html{background:#2a2d4d}
 .cards.two{grid-template-columns:repeat(2,1fr);max-width:760px}
 .cardgo{color:#d63f93;font-weight:800;margin-top:8px}
 @media (max-width:620px){.cards.two{grid-template-columns:1fr}}
+
+/* card packs coming-soon strip */
+.soon{padding:28px 0 8px}
+.soonpic{display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line-strong);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.soonpic img{display:block;width:100%;height:auto}
+.soon .lang-es{display:none}
+html[lang="es"] .soon .lang-en{display:none}
+html[lang="es"] .soon .lang-es{display:block}
+.soontxt{text-align:center;color:var(--muted);font-size:15.5px;margin:16px auto 0;max-width:640px}
+.soontxt a{color:var(--cyan);text-decoration:underline}
